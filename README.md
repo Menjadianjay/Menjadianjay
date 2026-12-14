@@ -16,6 +16,8 @@
 <br>
 **Retail Analytics** combining machine learning,data engineering, data analysis, and user experience of exploring possibilities in different scheme of retail data.
 <br>
+**E-commerce Analysis** Build E-Commerce late delivery analysis. 
+<br>
 
 ## Core Stack
 
