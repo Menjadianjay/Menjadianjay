@@ -19,6 +19,7 @@
 I like turning messy data into data people can trust. In my projects I check the source first, count what is wrong, fix it with documented rules, and add checks that fail loudly instead of passing bad data along.
 
 - **Data engineering:** PostgreSQL ETL pipelines with staging layers and quality gates
+- **Analytics:** a BigQuery and Data Studio dashboard that finds where e-commerce deliveries go late
 - **Machine learning:** a Javanese speech recognition thesis, evaluated with statistical tests
 - **Software:** a Laravel web application built with a team
 - **Teaching:** Teaching Assistant for Machine Learning and Object-Oriented Programming
@@ -28,9 +29,47 @@ I like turning messy data into data people can trust. In my projects I check the
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**E-commerce Logistics**](#e-commerce-logistics-delivery-delay-analysis) | A BigQuery analysis and three-page dashboard showing where, why and how much e-commerce orders are late | Google BigQuery, SQL, Google Data Studio |
 | [**Retail Analytics Platform**](#retail-analytics-platform) | A four-layer PostgreSQL ETL pipeline that publishes only data that passes its checks | PostgreSQL 16, PL/pgSQL, Python, Docker Compose |
 | [**Javanese speech recognition**](#javanese-speech-recognition-tdnn-vs-tdnn-f) | Bachelor's thesis comparing two acoustic models, TDNN and TDNN-F | Python, MFCC, Montreal Forced Aligner, N-gram LM |
 | [**Podomoro Laundry**](#podomoro-laundry-management-system) | A web application that replaced paper notes at a laundry business | Laravel 11, PHP 8.2, MySQL/SQLite, Tailwind CSS |
+
+---
+
+## E-commerce Logistics: Delivery Delay Analysis
+
+*Dec 2026 · [Repository and case studies](https://github.com/Menjadianjay/E-commerce-Logistics) · [Live dashboard](https://datastudio.google.com/reporting/4143b3f7-3601-463b-a22c-dc2fd8b1b891/page/p_mbv8d91aae)*
+
+An analysis of late deliveries in the public Olist Brazilian e-commerce dataset (2016–2018). It answers three questions: where orders are late, why they are late, and what to fix first. The data is stored and queried in Google BigQuery, and the results are in a three-page Data Studio dashboard.
+
+**Dashboard pages:** (1) the size of the problem and where it sits, (2) which delivery stage and route cause the delay, (3) an action list of sellers and routes to fix first. The wiki documents how each chart is built and the queries behind it.
+
+### What the data showed
+
+| Question | Answer |
+|---|---|
+| Who causes half of the late orders? | **98 of 627 sellers (15.6%).** The top seller has 172 late orders out of 1,772. Sellers rank high mostly because of volume, so the action list can also be sorted by late rate. |
+| Why is Alagoas the worst state? | **21.3% late rate** (85 of 399 orders). SP to AL is 23.7% on 257 orders, and most of the worst routes ship from São Paulo to the Northeast, which points at long distance. |
+| Is it the seller or the carrier? | **Mostly the carrier stage.** Late orders take about 23 more days than on-time orders, and about 20 of those days are with the carrier (27.9 days against 7.9). The seller stage adds 2.9 days and approval adds 0.1. |
+
+### The exception: sellers who hand over late
+
+- **22.3% of late orders** (1,461 of 6,547) were handed to the carrier after the seller's shipping limit. The other 78% were handed over on time and were still late.
+- **12 sellers** with at least 20 late orders handed over late on 30% or more of them. Together they cause 7.6% of all late orders and 21% of all late handovers.
+- A table sorted by late orders hides them: only one of the 10 sellers with the most late orders is mainly a seller problem, so the dashboard also shows the handover share.
+
+### Decisions I wrote down
+
+- **Hidden small groups:** sellers and routes with fewer than 30 orders are not shown, because small groups produce extreme rates.
+- **Minimum sample for seller checks:** the handover query only counts sellers with at least 20 late orders, so a few orders cannot mislead.
+- **Hints, not proof:** the next step shown on the action list is a suggestion. The orders behind a row should be checked before acting.
+
+### Known limits
+
+- The data shows where delay builds up, not why. Carrier days include distance, and the worst states are far from São Paulo, so it cannot separate a slow carrier from a long route.
+- Stage times are in whole days, so averages are approximate.
+
+`Google BigQuery` `SQL` `Google Data Studio` `GitHub Wiki`
 
 ---
 
@@ -155,6 +194,7 @@ A laundry business ran on paper notes. Our team replaced them with one Laravel w
 | Area | What I use |
 |---|---|
 | **Data engineering** | ETL pipeline design, staging layers, data cleaning and validation, quality gates, star schema modeling, PostgreSQL 16 (PL/pgSQL, CTEs, window functions), MySQL, SQLite |
+| **Analytics** | Google BigQuery, Google Data Studio, SQL analysis, dashboard design |
 | **Machine learning** | MFCC features, forced alignment, LDA, TDNN / TDNN-F, N-gram language models, random-search tuning, Shapiro-Wilk and paired t-tests |
 | **Languages** | Python (pandas, SQLAlchemy, psycopg2, NumPy), SQL, PL/pgSQL, Bash, Java, JavaScript, PHP |
 | **Linux and tools** | Ubuntu, Arch Linux; shell navigation, file permissions, process management, user administration, log troubleshooting; Docker, Docker Compose, Kubernetes, systemd, Git and GitHub |
