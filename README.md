@@ -16,10 +16,6 @@
 
 <br>
 
-**E-commerce Analysis** Build E-Commerce late delivery analysis. 
-
-<br>
-
 **Airplane Delay Analysis** A real-time flight tracking pipeline and analytics engine that eliminates data lag.
 
 <br>
