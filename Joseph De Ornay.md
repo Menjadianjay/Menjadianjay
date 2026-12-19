@@ -196,7 +196,7 @@ A laundry business ran on paper notes. Our team replaced them with one Laravel w
 | **Data engineering** | ETL pipeline design, staging layers, data cleaning and validation, quality gates, star schema modeling, PostgreSQL 16 (PL/pgSQL, CTEs, window functions) | MySQL, SQLite | Airflow, PySpark, AWS |
 | **Analytics** | SQL analysis | Google BigQuery, Google Data Studio, dashboard design | |
 | **Machine learning** | MFCC features, TDNN / TDNN-F, N-gram language models, random-search tuning, Shapiro-Wilk and paired t-tests | Forced alignment (Montreal Forced Aligner), LDA | |
-| **Languages** | Python (pandas, SQLAlchemy, psycopg2, NumPy), SQL, PL/pgSQL | Bash, Java, JavaScript, PHP | |
+| **Languages** | Python (pandas, SQLAlchemy, psycopg2, NumPy), SQL, PL/pgSQL, Bash|  Java, JavaScript, PHP | |
 | **Linux and tools** | Git and GitHub, Docker, Docker Compose, shell navigation, file permissions, | Ubuntu, Arch Linux,  process management, log troubleshooting | Kubernetes, systemd |
 | **Web** | | Laravel 11, Blade, Eloquent ORM, Tailwind CSS, Alpine.js, HTML5, CSS3 | |
 
