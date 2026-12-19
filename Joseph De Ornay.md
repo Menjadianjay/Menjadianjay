@@ -2,8 +2,8 @@
 
 <p align="center">
   <b>I build data pipelines that stop when the data is wrong, and I write down why each rule exists.</b><br>
-  Informatics graduate, Sanata Dharma University (July 2026) · Yogyakarta, Indonesia (UTC+7)<br>
-  Looking for a data engineering internship
+  Informatics graduate (July 2026) · Yogyakarta, Indonesia (UTC+7)
+  Open to entry-level data engineering roles, internships, and remote contract engineering work
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## About me
 
-I like turning messy data into data people can trust. In my projects I check the source first, count what is wrong, fix it with documented rules, and add checks that fail loudly instead of passing bad data along.
+I like turning messy data into data people can trust. In my projects I check the source first, count what is wrong, fix it with documented rules, and add checks that fail loudly instead of passing bad data along. Also I'm focused on data engineering, and I'm open to any hands-on role where I can build, test and improve real code, including contract work and evaluating AI coding tools.
 
 - **Data engineering:** PostgreSQL ETL pipelines with staging layers and quality gates
 - **Analytics:** a BigQuery and Data Studio dashboard that finds where e-commerce deliveries go late
@@ -191,14 +191,15 @@ A laundry business ran on paper notes. Our team replaced them with one Laravel w
 
 ## Skills
 
-| Area | What I use |
-|---|---|
-| **Data engineering** | ETL pipeline design, staging layers, data cleaning and validation, quality gates, star schema modeling, PostgreSQL 16 (PL/pgSQL, CTEs, window functions), MySQL, SQLite |
-| **Analytics** | Google BigQuery, Google Data Studio, SQL analysis, dashboard design |
-| **Machine learning** | MFCC features, forced alignment, LDA, TDNN / TDNN-F, N-gram language models, random-search tuning, Shapiro-Wilk and paired t-tests |
-| **Languages** | Python (pandas, SQLAlchemy, psycopg2, NumPy), SQL, PL/pgSQL, Bash, Java, JavaScript, PHP |
-| **Linux and tools** | Ubuntu, Arch Linux; shell navigation, file permissions, process management, user administration, log troubleshooting; Docker, Docker Compose, Kubernetes, systemd, Git and GitHub |
-| **Web** | Laravel 11, Blade, Eloquent ORM, Tailwind CSS, Alpine.js, HTML5, CSS3 |
+| Area | Strong (used in projects, can go deep) | Working (used, can explain) | Learning (studying, start applying in a project) |
+| --- | --- | --- | --- |
+| **Data engineering** | ETL pipeline design, staging layers, data cleaning and validation, quality gates, star schema modeling, PostgreSQL 16 (PL/pgSQL, CTEs, window functions) | MySQL, SQLite | Airflow, PySpark, AWS |
+| **Analytics** | SQL analysis | Google BigQuery, Google Data Studio, dashboard design | |
+| **Machine learning** | MFCC features, TDNN / TDNN-F, N-gram language models, random-search tuning, Shapiro-Wilk and paired t-tests | Forced alignment (Montreal Forced Aligner), LDA | |
+| **Languages** | Python (pandas, SQLAlchemy, psycopg2, NumPy), SQL, PL/pgSQL | Bash, Java, JavaScript, PHP | |
+| **Linux and tools** | Git and GitHub, Docker, Docker Compose, shell navigation, file permissions, | Ubuntu, Arch Linux,  process management, log troubleshooting | Kubernetes, systemd |
+| **Web** | | Laravel 11, Blade, Eloquent ORM, Tailwind CSS, Alpine.js, HTML5, CSS3 | |
+
 
 ## Experience
 
