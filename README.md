@@ -28,6 +28,10 @@
 
 <br>
 
+**Synthea Indonesia** Generates synthetic population data based on real statistical reports, with connected records for people, households and life events across seven Indonesian cities.
+
+<br>
+
 ## Core Stack
 
 <div align="center">
